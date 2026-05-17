@@ -1,0 +1,21 @@
+provider_id,name,specialty,department_id
+PR1,Aisha Khan,Cardiology,D3
+PR2,Benjamin Lee,Endocrinology,D4
+PR3,Charlotte Rivera,Emergency Medicine,D4
+PR4,Daniel Smith,Endocrinology,D1
+PR5,Emily Johnson,Emergency Medicine,D2
+PR6,Fatima Ali,Endocrinology,D3
+PR7,George Brown,Emergency Medicine,D1
+PR8,Hannah Davis,Emergency Medicine,D3
+PR9,Isaac Martinez,Endocrinology,D1
+PR10,Julia Wilson,Emergency Medicine,D3
+PR11,Kevin Patel,Pulmonology,D4
+PR12,Liam OConnor,Pediatric,D4
+PR13,Maya Chen,Pulmonology,D3
+PR14,Noah Thompson,Primary Care,D4
+PR15,Olivia Garcia,Pediatric,D4
+PR16,Priya Nair,Endocrinology,D3
+PR17,Quinn Murphy,Emergency Medicine,D1
+PR18,Rafael Torres,Pediatric,D4
+PR19,Sophia Rossi,Cardiology,D4
+PR20,Thomas Nguyen,Oncology,D2

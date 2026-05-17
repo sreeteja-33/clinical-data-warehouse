@@ -1,0 +1,40 @@
+timestamp,username,role,action,details
+2026-05-15 15:42:09,alice,clinician,login_success,User 'alice' logged in as clinician
+2026-05-15 15:42:25,alice,clinician,add_patient,Added new patient teja
+2026-05-15 15:42:35,alice,clinician,retrieve_patient,Retrieved patient teja
+2026-05-15 15:42:42,alice,clinician,logout,User 'alice' logged out
+2026-05-15 15:46:54,alice,clinician,login_success,User 'alice' logged in as clinician
+2026-05-15 15:59:19,alice,clinician,login_success,User 'alice' logged in as clinician
+2026-05-15 15:59:44,alice,clinician,add_patient,Added new patient teja
+2026-05-15 15:59:53,alice,clinician,retrieve_patient,Retrieved patient teja
+2026-05-15 16:00:13,alice,clinician,count_visits,"Date=2026-05-15, mode=total"
+2026-05-15 16:10:56,carol,management,login_success,User 'carol' logged in as management
+2026-05-15 16:10:59,carol,management,generate_key_statistics,Displayed 4 statistical plots
+2026-05-15 16:11:10,carol,management,monitor_revenue,Viewed department revenue
+2026-05-15 16:11:20,carol,management,logout,User 'carol' logged out
+2026-05-17 11:15:53,alice,clinician,login_success,User 'alice' logged in as clinician
+2026-05-17 11:16:02,alice,clinician,logout,User 'alice' logged out
+2026-05-17 11:16:12,alice,clinician,login_success,User 'alice' logged in as clinician
+2026-05-17 11:26:25,alice,clinician,login_success,User 'alice' logged in as clinician
+2026-05-17 11:26:52,alice,clinician,logout,User 'alice' logged out
+2026-05-17 12:04:22,alice,clinician,login_success,User 'alice' logged in as clinician
+2026-05-17 12:04:24,alice,clinician,login_success,User 'alice' logged in as clinician
+2026-05-17 12:08:43,alice,clinician,login_success,User 'alice' logged in as clinician
+2026-05-17 12:09:15,alice,clinician,login_success,User 'alice' logged in as clinician
+2026-05-17 12:11:59,alice,clinician,login_success,User 'alice' logged in as clinician
+2026-05-17 12:20:36,alice,clinician,login_success,User 'alice' logged in as clinician
+2026-05-17 12:23:28,alice,clinician,login_success,User 'alice' logged in as clinician
+2026-05-17 12:26:42,alice,clinician,login_success,User 'alice' logged in as clinician
+2026-05-17 12:28:49,carol,management,login_success,User 'carol' logged in as management
+2026-05-17 12:28:56,carol,management,generate_key_statistics,Displayed 4 statistical plots
+2026-05-17 12:28:59,carol,management,monitor_revenue,Viewed department revenue
+2026-05-17 12:29:09,carol,management,logout,User 'carol' logged out
+2026-05-17 12:29:28,frank,admin,login_success,User 'frank' logged in as admin
+2026-05-17 12:29:49,frank,admin,count_visits,"Date=2025-05-21, mode=total"
+2026-05-17 12:29:51,frank,admin,monitor_workload,Viewed provider workload
+2026-05-17 12:31:30,frank,admin,logout,User 'frank' logged out
+2026-05-17 12:31:57,frank,admin,login_success,User 'frank' logged in as admin
+2026-05-17 12:31:59,frank,admin,monitor_workload,Viewed provider workload
+2026-05-17 12:32:13,frank,admin,logout,User 'frank' logged out
+2026-05-17 12:32:24,nina,nurse,login_success,User 'nina' logged in as nurse
+2026-05-17 12:32:38,nina,nurse,logout,User 'nina' logged out
