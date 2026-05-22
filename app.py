@@ -450,7 +450,9 @@ class ClinicalDataWarehouseApp:
              height=1).pack(fill="x", padx=20, pady=(0, 8))
 
         ttk.Button(sidebar_inner, text="Logout", style="Sidebar.TButton",
-               command=self._handle_logout).pack(fill="x", pady=(0, 10))
+               command=self._handle_logout).pack(fill="x", pady=(0, 6))
+        ttk.Button(sidebar_inner, text="Exit", style="Danger.TButton",
+               command=self._handle_exit).pack(fill="x", pady=(0, 10))
 
         actions = tk.Frame(sidebar_inner, bg=sidebar_bg)
         actions.pack(fill="both", expand=True)
@@ -486,6 +488,13 @@ class ClinicalDataWarehouseApp:
         self.current_user = None
         self.current_role = None
         self._build_login()
+
+    def _handle_exit(self):
+        """Log the exit event and terminate the program."""
+        if self.current_user:
+            self.logger.log_action(self.current_user, self.current_role,
+                                   "exit", "User exited the program")
+        self.root.destroy()
 
     def _action_add_patient(self):
         page = self._content_page("Add Patient")

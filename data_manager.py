@@ -209,6 +209,9 @@ class DataManager:
                            if pr.patient_id != patient_id]
 
         self.save_patients()
+        self._save_encounters()
+        self._save_notes()
+        self._save_procedures()
         return True
 
     def get_patient(self, patient_id):
@@ -384,6 +387,30 @@ class DataManager:
             ])
             for e in self.encounters:
                 writer.writerow(e.to_row())
+
+    def _save_notes(self):
+        """Save the current notes list to the data directory."""
+        filepath = os.path.join(self.data_dir, "notes.csv")
+        with open(filepath, "w", newline="") as f:
+            writer = csv.writer(f)
+            writer.writerow([
+                "note_id", "patient_id", "encounter_id",
+                "note_date", "note_type", "note_text"
+            ])
+            for n in self.notes:
+                writer.writerow(n.to_row())
+
+    def _save_procedures(self):
+        """Save the current procedures list to the data directory."""
+        filepath = os.path.join(self.data_dir, "procedures.csv")
+        with open(filepath, "w", newline="") as f:
+            writer = csv.writer(f)
+            writer.writerow([
+                "procedure_id", "encounter_id", "patient_id",
+                "procedure_code", "procedure_name", "cost"
+            ])
+            for p in self.procedures:
+                writer.writerow(p.to_row())
 
     # ------------------------------------------------------------------
     # Helpers
